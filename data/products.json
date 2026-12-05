@@ -1,0 +1,496 @@
+{
+ "categories": {
+  "cloud-storage": {
+   "en": "Cloud storage & collaboration",
+   "de": "Cloud-Speicher & Zusammenarbeit"
+  },
+  "email": {
+   "en": "Email",
+   "de": "E-Mail"
+  },
+  "hosting": {
+   "en": "Hosting & cloud infrastructure",
+   "de": "Hosting & Cloud-Infrastruktur"
+  },
+  "ai": {
+   "en": "AI & language",
+   "de": "KI & Sprache"
+  },
+  "office": {
+   "en": "Office & productivity",
+   "de": "Büro & Produktivität"
+  },
+  "business": {
+   "en": "Business software",
+   "de": "Unternehmenssoftware"
+  },
+  "finance": {
+   "en": "Banking & finance",
+   "de": "Banking & Finanzen"
+  },
+  "web": {
+   "en": "Web, search & e-commerce",
+   "de": "Web, Suche & E-Commerce"
+  },
+  "security": {
+   "en": "Security & hardware",
+   "de": "Sicherheit & Hardware"
+  },
+  "social": {
+   "en": "Social & communication",
+   "de": "Soziale Medien & Kommunikation"
+  }
+ },
+ "products": [
+  {
+   "id": "nextcloud",
+   "name": "Nextcloud",
+   "country": "DE",
+   "url": "https://nextcloud.com",
+   "categories": [
+    "cloud-storage",
+    "office"
+   ],
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive",
+    "Microsoft OneDrive"
+   ],
+   "tags": [
+    "open-source",
+    "self-hosted"
+   ],
+   "en": "Self-hostable file sync, calendar, contacts and office suite.",
+   "de": "Selbst hostbare Dateisynchronisation mit Kalender, Kontakten und Office-Paket."
+  },
+  {
+   "id": "owncloud",
+   "name": "ownCloud",
+   "country": "DE",
+   "url": "https://owncloud.com",
+   "categories": [
+    "cloud-storage"
+   ],
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "tags": [
+    "open-source",
+    "self-hosted"
+   ],
+   "en": "File sync and share platform you run on your own servers.",
+   "de": "Plattform für Dateisynchronisation und Freigabe auf eigenen Servern."
+  },
+  {
+   "id": "mailbox-org",
+   "name": "mailbox.org",
+   "country": "DE",
+   "url": "https://mailbox.org",
+   "categories": [
+    "email",
+    "office"
+   ],
+   "alternative_to": [
+    "Gmail",
+    "Outlook.com"
+   ],
+   "tags": [
+    "eu-hosting"
+   ],
+   "en": "Paid email with calendar, office and video, hosted in Germany.",
+   "de": "Kostenpflichtiges E-Mail-Postfach mit Kalender, Office und Video, gehostet in Deutschland."
+  },
+  {
+   "id": "posteo",
+   "name": "Posteo",
+   "country": "DE",
+   "url": "https://posteo.de",
+   "categories": [
+    "email"
+   ],
+   "alternative_to": [
+    "Gmail",
+    "Yahoo Mail"
+   ],
+   "tags": [
+    "eu-hosting"
+   ],
+   "en": "Ad-free, privacy-focused email provider with sustainable hosting.",
+   "de": "Werbefreier, datenschutzorientierter E-Mail-Anbieter mit nachhaltigem Hosting."
+  },
+  {
+   "id": "tuta",
+   "name": "Tuta",
+   "country": "DE",
+   "url": "https://tuta.com",
+   "categories": [
+    "email"
+   ],
+   "alternative_to": [
+    "Gmail",
+    "Outlook.com"
+   ],
+   "tags": [
+    "open-source",
+    "eu-hosting"
+   ],
+   "en": "End-to-end encrypted email and calendar (formerly Tutanota).",
+   "de": "Ende-zu-Ende-verschlüsselte E-Mail und Kalender (früher Tutanota)."
+  },
+  {
+   "id": "open-xchange",
+   "name": "Open-Xchange",
+   "country": "DE",
+   "url": "https://www.open-xchange.com",
+   "categories": [
+    "email",
+    "business"
+   ],
+   "alternative_to": [
+    "Microsoft Exchange"
+   ],
+   "tags": [
+    "open-source"
+   ],
+   "en": "Email, calendar and collaboration software for providers and companies.",
+   "de": "E-Mail-, Kalender- und Kollaborationssoftware für Provider und Unternehmen."
+  },
+  {
+   "id": "hetzner",
+   "name": "Hetzner",
+   "country": "DE",
+   "url": "https://www.hetzner.com",
+   "categories": [
+    "hosting"
+   ],
+   "alternative_to": [
+    "AWS",
+    "DigitalOcean"
+   ],
+   "tags": [
+    "eu-hosting"
+   ],
+   "en": "Servers, cloud and storage from German data centers at low prices.",
+   "de": "Server, Cloud und Speicher aus deutschen Rechenzentren zu günstigen Preisen."
+  },
+  {
+   "id": "ionos",
+   "name": "IONOS",
+   "country": "DE",
+   "url": "https://www.ionos.de",
+   "categories": [
+    "hosting"
+   ],
+   "alternative_to": [
+    "AWS",
+    "GoDaddy"
+   ],
+   "tags": [
+    "eu-hosting"
+   ],
+   "en": "Domains, web hosting and cloud infrastructure.",
+   "de": "Domains, Webhosting und Cloud-Infrastruktur."
+  },
+  {
+   "id": "stackit",
+   "name": "STACKIT",
+   "country": "DE",
+   "url": "https://www.stackit.de",
+   "categories": [
+    "hosting"
+   ],
+   "alternative_to": [
+    "AWS",
+    "Microsoft Azure",
+    "Google Cloud"
+   ],
+   "tags": [
+    "eu-hosting"
+   ],
+   "en": "Cloud platform of the Schwarz Group with European data centers.",
+   "de": "Cloud-Plattform der Schwarz Gruppe mit europäischen Rechenzentren."
+  },
+  {
+   "id": "netcup",
+   "name": "netcup",
+   "country": "DE",
+   "url": "https://www.netcup.de",
+   "categories": [
+    "hosting"
+   ],
+   "alternative_to": [
+    "AWS",
+    "DigitalOcean"
+   ],
+   "tags": [
+    "eu-hosting"
+   ],
+   "en": "Root servers, vServers and webhosting from Germany.",
+   "de": "Rootserver, vServer und Webhosting aus Deutschland."
+  },
+  {
+   "id": "contabo",
+   "name": "Contabo",
+   "country": "DE",
+   "url": "https://contabo.com",
+   "categories": [
+    "hosting"
+   ],
+   "alternative_to": [
+    "AWS",
+    "DigitalOcean"
+   ],
+   "tags": [
+    "eu-hosting"
+   ],
+   "en": "Virtual and dedicated servers with large resources for the price.",
+   "de": "Virtuelle und dedizierte Server mit viel Leistung fürs Geld."
+  },
+  {
+   "id": "mittwald",
+   "name": "mittwald",
+   "country": "DE",
+   "url": "https://www.mittwald.de",
+   "categories": [
+    "hosting"
+   ],
+   "alternative_to": [
+    "GoDaddy",
+    "WP Engine"
+   ],
+   "tags": [
+    "eu-hosting"
+   ],
+   "en": "Managed hosting for agencies and web projects, hosted in Germany.",
+   "de": "Managed Hosting für Agenturen und Webprojekte, gehostet in Deutschland."
+  },
+  {
+   "id": "aleph-alpha",
+   "name": "Aleph Alpha",
+   "country": "DE",
+   "url": "https://aleph-alpha.com",
+   "categories": [
+    "ai"
+   ],
+   "alternative_to": [
+    "OpenAI"
+   ],
+   "tags": [
+    "eu-hosting"
+   ],
+   "en": "German AI company building language models for enterprises and public bodies.",
+   "de": "Deutsches KI-Unternehmen mit Sprachmodellen für Unternehmen und Behörden."
+  },
+  {
+   "id": "deepl",
+   "name": "DeepL",
+   "country": "DE",
+   "url": "https://www.deepl.com",
+   "categories": [
+    "ai"
+   ],
+   "alternative_to": [
+    "Google Translate"
+   ],
+   "tags": [
+    "freemium"
+   ],
+   "en": "Machine translation and writing assistant from Cologne.",
+   "de": "Maschinelle Übersetzung und Schreibassistent aus Köln."
+  },
+  {
+   "id": "libreoffice",
+   "name": "LibreOffice",
+   "country": "DE",
+   "url": "https://www.libreoffice.org",
+   "categories": [
+    "office"
+   ],
+   "alternative_to": [
+    "Microsoft Office"
+   ],
+   "tags": [
+    "open-source",
+    "free"
+   ],
+   "en": "Free office suite developed by The Document Foundation.",
+   "de": "Freie Office-Suite der Document Foundation."
+  },
+  {
+   "id": "openproject",
+   "name": "OpenProject",
+   "country": "DE",
+   "url": "https://www.openproject.org",
+   "categories": [
+    "office",
+    "business"
+   ],
+   "alternative_to": [
+    "Jira",
+    "Asana",
+    "MS Project"
+   ],
+   "tags": [
+    "open-source",
+    "self-hosted"
+   ],
+   "en": "Project management with Gantt charts, boards and time tracking.",
+   "de": "Projektmanagement mit Gantt-Diagrammen, Boards und Zeiterfassung."
+  },
+  {
+   "id": "typo3",
+   "name": "TYPO3",
+   "country": "DE",
+   "url": "https://typo3.org",
+   "categories": [
+    "web"
+   ],
+   "alternative_to": [
+    "WordPress",
+    "Adobe Experience Manager"
+   ],
+   "tags": [
+    "open-source",
+    "self-hosted"
+   ],
+   "en": "Enterprise open source content management system.",
+   "de": "Open-Source-Content-Management-System für Unternehmen."
+  },
+  {
+   "id": "shopware",
+   "name": "Shopware",
+   "country": "DE",
+   "url": "https://www.shopware.com",
+   "categories": [
+    "web"
+   ],
+   "alternative_to": [
+    "Shopify",
+    "Magento"
+   ],
+   "tags": [
+    "open-source",
+    "self-hosted"
+   ],
+   "en": "E-commerce platform with an open source core.",
+   "de": "E-Commerce-Plattform mit Open-Source-Kern."
+  },
+  {
+   "id": "ecosia",
+   "name": "Ecosia",
+   "country": "DE",
+   "url": "https://www.ecosia.org",
+   "categories": [
+    "web"
+   ],
+   "alternative_to": [
+    "Google Search"
+   ],
+   "tags": [
+    "free"
+   ],
+   "en": "Search engine that uses its profits to plant trees.",
+   "de": "Suchmaschine, die mit ihren Gewinnen Bäume pflanzt."
+  },
+  {
+   "id": "personio",
+   "name": "Personio",
+   "country": "DE",
+   "url": "https://www.personio.com",
+   "categories": [
+    "business"
+   ],
+   "alternative_to": [
+    "Workday",
+    "BambooHR"
+   ],
+   "tags": [],
+   "en": "HR software for recruiting, payroll preparation and people data.",
+   "de": "HR-Software für Recruiting, Lohnvorbereitung und Personaldaten."
+  },
+  {
+   "id": "celonis",
+   "name": "Celonis",
+   "country": "DE",
+   "url": "https://www.celonis.com",
+   "categories": [
+    "business"
+   ],
+   "alternative_to": [
+    "UiPath"
+   ],
+   "tags": [],
+   "en": "Process mining platform that finds bottlenecks in business processes, also on SAP data.",
+   "de": "Process-Mining-Plattform, die Engpässe in Geschäftsprozessen findet, auch auf SAP-Daten."
+  },
+  {
+   "id": "datev",
+   "name": "DATEV",
+   "country": "DE",
+   "url": "https://www.datev.de",
+   "categories": [
+    "business",
+    "finance"
+   ],
+   "alternative_to": [
+    "QuickBooks"
+   ],
+   "tags": [],
+   "en": "Accounting, payroll and tax software, standard among German tax advisors.",
+   "de": "Software für Buchführung, Lohn und Steuern, Standard bei deutschen Steuerberatern."
+  },
+  {
+   "id": "nitrokey",
+   "name": "Nitrokey",
+   "country": "DE",
+   "url": "https://www.nitrokey.com",
+   "categories": [
+    "security"
+   ],
+   "alternative_to": [
+    "YubiKey"
+   ],
+   "tags": [
+    "open-source"
+   ],
+   "en": "Open source hardware security keys made in Germany.",
+   "de": "Open-Source-Hardware-Sicherheitsschlüssel aus Deutschland."
+  },
+  {
+   "id": "teamviewer",
+   "name": "TeamViewer",
+   "country": "DE",
+   "url": "https://www.teamviewer.com",
+   "categories": [
+    "security",
+    "business"
+   ],
+   "alternative_to": [
+    "Splashtop",
+    "LogMeIn"
+   ],
+   "tags": [],
+   "en": "Remote access and support software.",
+   "de": "Software für Fernzugriff und Fernwartung."
+  },
+  {
+   "id": "mastodon",
+   "name": "Mastodon",
+   "country": "DE",
+   "url": "https://joinmastodon.org",
+   "categories": [
+    "social"
+   ],
+   "alternative_to": [
+    "X (Twitter)"
+   ],
+   "tags": [
+    "open-source",
+    "free"
+   ],
+   "en": "Decentralised social network run by Mastodon gGmbH, not tied to one company's servers.",
+   "de": "Dezentrales soziales Netzwerk der Mastodon gGmbH, nicht an Server eines einzelnen Unternehmens gebunden."
+  }
+ ]
+}
