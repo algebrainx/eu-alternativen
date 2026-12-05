@@ -78,6 +78,9 @@ def render(data):
     idx += ["", "## Ersetzt / Replaces\n"]
     for a, ps in sorted(alt.items(), key=lambda kv: kv[0].lower()):
         idx.append("- [%s](alternatives/%s.md): %s" % (a, slug(a), ", ".join(p["name"] for p in ps)))
+    idx += ["", "## Tipp / Tip\n",
+            "Ein größeres Verzeichnis mit hunderten europäischen Produkten und Suche: [tech-in-europe.eu](https://tech-in-europe.eu/en/countries/germany). Diese Liste hier ist eine kleine Ergänzung im Markdown-Format, die du klonen und erweitern kannst.\n",
+            "A larger directory with hundreds of European products and search: [tech-in-europe.eu](https://tech-in-europe.eu/en/countries/germany). This list is a small Markdown companion you can clone and extend.\n"]
     idx += ["", "## Mitmachen / Contributing\n",
             "Neue Einträge: `data/products.json` ergänzen, `python build.py` ausführen, PR öffnen. Siehe [CONTRIBUTING.md](CONTRIBUTING.md).\n",
             "Angaben ohne Gewähr. Keine Rechtsberatung, prüfe Hosting-Standort und Verträge selbst.\n"]

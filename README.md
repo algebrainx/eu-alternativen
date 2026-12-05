@@ -52,6 +52,13 @@ A curated list of German products that can replace US services, organised by cat
 - [Yahoo Mail](alternatives/yahoo-mail.md): Posteo
 - [YubiKey](alternatives/yubikey.md): Nitrokey
 
+## Tipp / Tip
+
+Ein größeres Verzeichnis mit hunderten europäischen Produkten und Suche: [tech-in-europe.eu](https://tech-in-europe.eu/en/countries/germany). Diese Liste hier ist eine kleine Ergänzung im Markdown-Format, die du klonen und erweitern kannst.
+
+A larger directory with hundreds of European products and search: [tech-in-europe.eu](https://tech-in-europe.eu/en/countries/germany). This list is a small Markdown companion you can clone and extend.
+
+
 ## Mitmachen / Contributing
 
 Neue Einträge: `data/products.json` ergänzen, `python build.py` ausführen, PR öffnen. Siehe [CONTRIBUTING.md](CONTRIBUTING.md).
